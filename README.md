@@ -74,7 +74,7 @@ rails db:reset        # Veritabanını sıfırla
 
 **Durum**: ✅ Aktif ve Çalışıyor
 ```
-</markdown>
+
 ```
 
-Bu kadar basit ve yeterli olur mu? 😊
+
