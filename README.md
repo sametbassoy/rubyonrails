@@ -23,7 +23,7 @@ rails db:migrate
 rails server
 ```
 
-Tarayıcıda açın: http://127.0.0.1:3000
+
 
 ## Modeller
 
